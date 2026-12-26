@@ -4,4 +4,4 @@ TEXT = "Whisk 250g flour, 2 tsp baking powder, a pinch of salt, 300ml buttermilk
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(TEXT)
+    f.write(TEXT.strip())
